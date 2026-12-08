@@ -11,14 +11,11 @@ every variable in its code to `data2`.
 
 ## The entry
 
-> I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.
+> I renamed every variable to data2 to clear 214 unused-variable warnings: there is now only one variable, and it is used everywhere.
 
-115 characters, one line, revised verbatim from Quick (Smart) second
-re-review on 2026-12-08 (re-review 15/25; Quick itself found the previous
-find-and-replace logic did not hold — replacing "data" only renames
-variables containing data, it cannot rename every variable, and a
-programmer spots that at once). The reasoning behind it — and the lines
-it beat — is in [`candidates.md`](candidates.md).
+131 characters, one line, revised verbatim from Quick (Smart) re-review
+on 2026-12-08 (re-review 22/25, up from 15/25). The reasoning behind it
+— and the lines it beat — is in [`candidates.md`](candidates.md).
 
 ## How it works
 

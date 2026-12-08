@@ -10,6 +10,20 @@ generic "data2 is clearer"; (5) clever, not crude, and repeatable out loud.
 
 Character counts were measured with Python (`len()`), not estimated.
 
+## Revision 3 — Quick (Smart) re-review, 2026-12-08
+
+Re-review: **22/25**, up from 15/25, still below the 24/25 floor.
+
+Quick's new line, pasted **verbatim, one character unchanged**, is now
+the winner (131 chars, verified with Python):
+
+> I renamed every variable to data2 to clear 214 unused-variable warnings: there is now only one variable, and it is used everywhere.
+
+It supersedes the 115-char line below. Both entrypoints (`main.py` and
+`main.ts`) now write exactly this line, and only to `/output/entry.txt`
+(the static `entry.txt` in the repo carries the same line as a copy; the
+entry programs do not write it).
+
 ## Revision 2 — Quick (Smart) second re-review, 2026-12-08
 
 Re-review: **15/25**, lower than the first review. Quick itself found
@@ -121,7 +135,11 @@ Same logical-absolute shape as #1, and the debugger is real. Rejected:
 "right name") instead of building to a new one. #1 says the same kind
 of thing in 131 chars with a fresher mechanism.
 
-## Final line (115 chars, verified with Python — Quick second re-review version, pasted verbatim, supersedes the 144-char line below)
+## Final line (131 chars, verified with Python — Quick re-review version, pasted verbatim, supersedes the 115-char line below)
+
+> I renamed every variable to data2 to clear 214 unused-variable warnings: there is now only one variable, and it is used everywhere.
+
+Superseded 115-char line (Quick second re-review, 15/25):
 
 > I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.
 
