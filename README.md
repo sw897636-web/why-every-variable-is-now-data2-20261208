@@ -11,18 +11,22 @@ every variable in its code to `data2`.
 
 ## The entry
 
-> Every variable is data2 now because autocomplete kept offering the wrong name, and a menu with one item cannot offer the wrong one.
+> Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.
 
-131 characters, one line, written by the agent in this session. The
-reasoning behind it — and the six other lines it beat — is in
+144 characters, one line, revised verbatim from Quick (Smart) re-review
+on 2026-12-08 (first review 17/25; the original autocomplete-menu line
+was judged too generic — the mechanism worked for any name, not data2
+specifically). The reasoning behind it — and the lines it beat — is in
 [`candidates.md`](candidates.md).
 
 ## How it works
 
-`main.ts` (Node 22, TypeScript run as-is) writes that one line to
-`/output/entry.txt` — nothing else, no network, no secrets.
+`main.py` (Python 3) and `main.ts` (Node 22, TypeScript run as-is) both
+write that one line to `/output/entry.txt` — nothing else, no network,
+no secrets.
 
 ```sh
+python3 main.py
 node main.ts
 cat /output/entry.txt
 ```

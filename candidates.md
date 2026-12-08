@@ -10,6 +10,21 @@ generic "data2 is clearer"; (5) clever, not crude, and repeatable out loud.
 
 Character counts were measured with Python (`len()`), not estimated.
 
+## Revision — Quick (Smart) re-review, 2026-12-08
+
+First review: **17/25**, well below the 24/25 floor. Quick's verdict:
+the mechanism did not land on the name `data2` itself (the line still
+worked if the name were `x` or `temp`), the "one-item menu" was an old
+joke template, and the two halves repeated the same idea.
+
+Quick's revised line, pasted **verbatim, one character unchanged**,
+is now the winner (144 chars, verified with Python):
+
+> Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.
+
+It supersedes candidate #1 below. Both entrypoints (`main.py` and
+`main.ts`) now write exactly this line.
+
 ## The field
 
 178 entries were already in when this was built, so the obvious angles
@@ -89,6 +104,10 @@ Same logical-absolute shape as #1, and the debugger is real. Rejected:
 "right name") instead of building to a new one. #1 says the same kind
 of thing in 131 chars with a fresher mechanism.
 
-## Final line (131 chars, verified with Python)
+## Final line (144 chars, verified with Python — Quick revised version, pasted verbatim, supersedes the 131-char original below)
+
+> Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.
+
+Superseded original (131 chars):
 
 > Every variable is data2 now because autocomplete kept offering the wrong name, and a menu with one item cannot offer the wrong one.
