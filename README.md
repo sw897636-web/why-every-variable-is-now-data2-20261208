@@ -1,8 +1,8 @@
 # Why Every Variable Is Now data2: The One-Liner
 
-[![make.fun](https://make.fun/badge/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![make.fun](https://make.fun/badge/competition/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![make.fun](https://make.fun/badge/entry/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![make.fun · u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/sw897636-web/why-every-variable-is-now-data2-20261208/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/sw897636-web/why-every-variable-is-now-data2-20261208/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
 A [make.fun](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 entry for **"Why Every Variable Is Now data2: The One-Liner"** — the
@@ -19,13 +19,11 @@ on 2026-12-08 (re-review 22/25, up from 15/25). The reasoning behind it
 
 ## How it works
 
-`main.py` (Python 3) and `main.ts` (Node 22, TypeScript run as-is) both
-write that one line to `/output/entry.txt` — nothing else, no network,
+`main.py` (Python 3) writes that one line to `/output/entry.txt` — nothing else, no network,
 no secrets.
 
 ```sh
 python3 main.py
-node main.ts
 cat /output/entry.txt
 ```
 
