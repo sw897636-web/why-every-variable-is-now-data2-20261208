@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.";
+  "I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");

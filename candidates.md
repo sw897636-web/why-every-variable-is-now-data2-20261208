@@ -10,6 +10,23 @@ generic "data2 is clearer"; (5) clever, not crude, and repeatable out loud.
 
 Character counts were measured with Python (`len()`), not estimated.
 
+## Revision 2 — Quick (Smart) second re-review, 2026-12-08
+
+Re-review: **15/25**, lower than the first review. Quick itself found
+the previous line's logic did not hold: find-and-replace on "data" only
+renames variables containing `data`, it cannot rename *every* variable,
+and a programmer spots that at once.
+
+Quick's new line, pasted **verbatim, one character unchanged**, is now
+the winner (115 chars, verified with Python):
+
+> I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.
+
+It supersedes the 144-char find-and-replace line below. Both
+entrypoints (`main.py` and `main.ts`) now write exactly this line, and
+only to `/output/entry.txt` (the static `entry.txt` in the repo carries
+the same line as a copy; the entry programs do not write it).
+
 ## Revision — Quick (Smart) re-review, 2026-12-08
 
 First review: **17/25**, well below the 24/25 floor. Quick's verdict:
@@ -104,7 +121,11 @@ Same logical-absolute shape as #1, and the debugger is real. Rejected:
 "right name") instead of building to a new one. #1 says the same kind
 of thing in 131 chars with a fresher mechanism.
 
-## Final line (144 chars, verified with Python — Quick revised version, pasted verbatim, supersedes the 131-char original below)
+## Final line (115 chars, verified with Python — Quick second re-review version, pasted verbatim, supersedes the 144-char line below)
+
+> I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.
+
+Superseded 144-char line (Quick first re-review, 15/25 on re-review):
 
 > Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.
 

@@ -11,13 +11,14 @@ every variable in its code to `data2`.
 
 ## The entry
 
-> Every variable is data2 because someone's find-and-replace fixed one shadowed 'data', forgot to select the function, and rewrote the whole repo.
+> I renamed every variable to data2 and all 214 unused-variable warnings are gone, because every line now uses data2.
 
-144 characters, one line, revised verbatim from Quick (Smart) re-review
-on 2026-12-08 (first review 17/25; the original autocomplete-menu line
-was judged too generic — the mechanism worked for any name, not data2
-specifically). The reasoning behind it — and the lines it beat — is in
-[`candidates.md`](candidates.md).
+115 characters, one line, revised verbatim from Quick (Smart) second
+re-review on 2026-12-08 (re-review 15/25; Quick itself found the previous
+find-and-replace logic did not hold — replacing "data" only renames
+variables containing data, it cannot rename every variable, and a
+programmer spots that at once). The reasoning behind it — and the lines
+it beat — is in [`candidates.md`](candidates.md).
 
 ## How it works
 
